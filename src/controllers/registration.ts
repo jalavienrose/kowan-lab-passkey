@@ -76,7 +76,7 @@ export const handleRegisterFinish = async (req: Request, res: Response, next: Ne
                 uint8ArrayToBase64(credentialID),
                 uint8ArrayToBase64(credentialPublicKey),
                 counter,
-                transportsString);
+                (body.response.transports || []).join(","));
             res.send({verified: true});
         } else {
             next(new CustomError('Verification failed', 400));

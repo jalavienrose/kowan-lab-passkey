@@ -28,6 +28,7 @@
   },
   "dependencies": {
     "@simplewebauthn/server": "^8.3.5",
+    "@simplewebauthn/typescript-types": "8.3.4",
     "@types/express-session": "^1.17.10",
     "@types/uuid": "^9.0.7",
     "cors": "^2.8.5",
